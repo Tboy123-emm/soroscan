@@ -9,6 +9,11 @@ import re
 import sys
 from pathlib import Path
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 def check_file_syntax(filepath):
     """Check Python syntax of a file."""
     try:
